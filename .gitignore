@@ -1,0 +1,31 @@
+# Local environment variables
+.env
+.env.local
+.env.*
+
+# Node modules
+node_modules/
+
+# Maven / Java build artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+
+# IDE / Editor configuration files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+Desktop.ini
